@@ -1,8 +1,6 @@
 # Hi, I'm John 👋
 
-Senior software engineer in Edina, MN. I build Go services, event pipelines, geospatial systems and agentic AI.
-
-I work on last-mile delivery at Shipt, a Target subsidiary: Go microservices, high-throughput Kafka pipelines, geospatial tooling and multi-agent AI systems. Before that I built data-heavy React and Python apps in fintech, and shipped web and mobile apps for 30+ agency clients.
+Senior software engineer in Edina, MN. I work on event-driven systems, mainly in Go, Python and JavaScript, and I'm focused on getting better at building with AI.
 
 🌐 **Website:** [jackcaspers.github.io](https://jackcaspers.github.io/) · 💼 [LinkedIn](https://www.linkedin.com/in/john-a-caspers/) · 📡 [RSS](https://jackcaspers.github.io/feed.xml)
 
